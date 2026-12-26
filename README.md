@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Reporting (Balance, Payout & Revenue Reconciliation)](https://stripe.com)**  
-
-  Automated payment and settlement reporting suite itemizing gross charges, processing fees, refunds, disputes, FX conversions, and net bank payouts with direct ERP/warehouse sync.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Industry-benchmark financial close and account reconciliation SaaS automating high-volume multi-way transaction matching, balance sheet substantiation, journal entry governance, and audit binder preparation.
-
-
-
-- **[FloQast](https://floqast.com)**  
-
-  Accounting workflow and close management platform built by former auditors uniting month-end close checklists, automated account reconciliations, Flux variance analysis, and SOX compliance controls.
-
-
-
-- **[Trintech (Cadency & Adra)](https://trintech.com)**  
-
-  Enterprise Record-to-Report (R2R) and financial reconciliation suite delivering automated bank/credit-card/intercompany matching, exception management, and close compliance.
-
-
-
-- **[ReconArt](https://reconart.com)**  
-
-  End-to-end enterprise reconciliation software handling bank, credit card, payment processor, intercompany, and balance sheet reconciliations with configurable matching rules and audit trails.
-
-
-
-- **[Ledge](https://ledge.co)**  
-
-  Automated finance operations and continuous reconciliation platform connecting banks, payment processors, and ERPs to match transactions in real time without engineering maintenance.
-
-
-
-- **[Modern Treasury](https://moderntreasury.com)**  
-
-  Payment operations and programmable double-entry ledger platform automating bank file initiation (ACH, Fedwire, SEPA, RTP), real-time bank statement reconciliation, and cash visibility.
-
-
-
-- **[Numeric](https://numeric.io)**  
-
-  AI-driven financial close and accounting operations platform uniting month-end close checklists, automated account reconciliations, Flux variance explanations, and technical accounting guidance.
-
-
-
-- **[OneStream](https://onestream.com)**  
-
-  Unified Corporate Performance Management (CPM) platform uniting multi-entity financial consolidation, close management, account reconciliations, and statutory reporting in one system.
-
-
-
-- **[AutoRek](https://autorek.com)**  
-
-  High-volume financial controls, data management, and regulatory reconciliation platform engineered for banking, payments, insurance, and asset management institutions.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Stripe Reporting (Balance, Payout & Revenue Reconciliation)](https://stripe.com)** | Automated payment and settlement reporting suite itemizing gross charges, processing fees, refunds, disputes, FX conversions, and net bank payouts with direct ERP/warehouse sync. | **Stripe Sigma:** $10/mo (annual) or $15/mo (monthly) for up to 250 charges; **Revenue Recognition:** ~$45/mo (scales with billing volume) | 30-day free trial for Sigma and Revenue Recognition; free indefinitely in Stripe test mode/sandbox |
+| **[BlackLine](https://blackline.com)** | Industry-benchmark financial close and account reconciliation SaaS automating high-volume multi-way transaction matching, balance sheet substantiation, journal entry governance, and audit binder preparation. | ~$15,000–$18,000/yr (entry-level estimate; median ~$34,000–$77,000/yr) | No free tier or self-serve free trial; guided sales demo only |
+| **[FloQast](https://floqast.com)** | Accounting workflow and close management platform built by former auditors uniting month-end close checklists, automated account reconciliations, Flux variance analysis, and SOX compliance controls. | ~$999/mo (~$12,000/yr entry-level estimate; median ~$24,000/yr) | No free tier or self-serve free trial; scheduled sales demo only |
+| **[Trintech (Cadency & Adra)](https://trintech.com)** | Enterprise Record-to-Report (R2R) and financial reconciliation suite delivering automated bank/credit-card/intercompany matching, exception management, and close compliance. | **Adra:** ~$30,000/yr (mid-market estimate); **Cadency:** ~$300,000/yr (enterprise estimate) | No free tier, sandbox, or self-serve free trial; custom sales demo only |
+| **[ReconArt](https://reconart.com)** | End-to-end enterprise reconciliation software handling bank, credit card, payment processor, intercompany, and balance sheet reconciliations with configurable matching rules and audit trails. | ~$300/user/mo (directory baseline estimate; edition-based annual subscription) | No free tier or self-serve free trial; customized product demo only |
+| **[Ledge](https://ledge.co)** | Automated finance operations and continuous reconciliation platform connecting banks, payment processors, and ERPs to match transactions in real time without engineering maintenance. | Quote-based single platform SaaS fee with unlimited user seats (tailored to workflow/volume) | No free tier or self-serve free trial; sales-led demo only |
+| **[Modern Treasury](https://moderntreasury.com)** | Payment operations and programmable double-entry ledger platform automating bank file initiation (ACH, Fedwire, SEPA, RTP), real-time bank statement reconciliation, and cash visibility. | ~$2,000/mo on annual commitments (platform access estimate; scales with volume) | No free trial for live funds; free developer sandbox/test environment available |
+| **[Numeric](https://numeric.io)** | AI-driven financial close and accounting operations platform uniting month-end close checklists, automated account reconciliations, Flux variance explanations, and technical accounting guidance. | ~$30/user/mo (historical Essentials baseline; currently modular quote-based packages) | No free tier or self-serve free trial; sales-led demo only |
+| **[OneStream](https://onestream.com)** | Unified Corporate Performance Management (CPM) platform uniting multi-entity financial consolidation, close management, account reconciliations, and statutory reporting in one system. | ~$50,000–$100,000/yr (entry-level estimate; average enterprise ~$150,000–$300,000/yr) | No free tier or self-serve free trial; scheduled custom demo only |
+| **[AutoRek](https://autorek.com)** | High-volume financial controls, data management, and regulatory reconciliation platform engineered for banking, payments, insurance, and asset management institutions. | Quote-based enterprise licensing (tailored to modules, data volume/rows, and user seats) | No free tier or self-serve free trial; customized demo via sales or Azure Marketplace |
 
 
 
