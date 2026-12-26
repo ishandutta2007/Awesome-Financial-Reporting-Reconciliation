@@ -62,96 +62,96 @@ The global **Account Reconciliation Software** market is valued at approximately
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted descending by GitHub star count)*
+*(Sorted descending by GitHub Stars_Count)*
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** <a href="https://github.com/apache/superset/stargazers"><img src="https://img.shields.io/github/stars/apache/superset?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** <a href="https://github.com/apache/superset/stargazers"><img src="https://img.shields.io/github/stars/apache/superset?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise-ready open-source business intelligence and data visualization platform used by finance and data teams to build real-time reconciliation dashboards, break-monitoring views, and executive close reporting.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modular open-source business suite uniting automated bank feeds, configurable reconciliation rule models (for bank fees, FX differences, and write-offs), and real-time accounting dashboards.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** <a href="https://github.com/metabase/metabase/stargazers"><img src="https://img.shields.io/github/stars/metabase/metabase?style=social&color=white" alt="GitHub_Stars"/></a>  
   Self-hosted open-source BI and analytics tool enabling finance teams to query ledger databases, schedule automated variance alerts, and share audit-ready financial close reports.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub_Stars"/></a>  
   Self-hosted OCR document archive and indexing system for digitizing monthly PDF bank statements, invoices, and merchant settlement advice into searchable, auditable records.
 
-- **[Juspay Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch/stargazers" style="display:none" /></a><a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Juspay Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch/stargazers" style="display:none" /></a><a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source payment switch written in Rust providing unified multi-processor routing, ledgering, and automated payment-to-settlement reconciliation across global PSPs.
 
-- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** <a href="https://github.com/duckdb/duckdb/stargazers"><img src="https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white" alt="GitHub stars"/></a>  
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** <a href="https://github.com/duckdb/duckdb/stargazers"><img src="https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white" alt="GitHub_Stars"/></a>  
   Blazing-fast open-source in-process analytical SQL database capable of joining and reconciling millions of payment processor rows, Parquet logs, and bank CSV files in milliseconds.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub_Stars"/></a>  
   Comprehensive 100% open-source enterprise ERP offering an interactive Bank Reconciliation Tool matching imported bank statements (CSV/XLSX/OFX) against Payment Entries, Journal Entries, and Invoices with auto-voucher creation.
 
-- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** <a href="https://github.com/actualbudget/actual/stargazers"><img src="https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** <a href="https://github.com/actualbudget/actual/stargazers"><img src="https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white" alt="GitHub_Stars"/></a>  
   Local-first, privacy-focused open-source financial ledger featuring rule-based transaction auto-categorization, multi-account statement reconciliation, and duplicate detection.
 
-- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii/stargazers"><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii/stargazers"><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white" alt="GitHub_Stars"/></a>  
   Self-hosted open-source personal and small-business double-entry financial manager with automated bank imports, rule-based reconciliation, and detailed cash-flow reporting.
 
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** <a href="https://github.com/airbytehq/airbyte/stargazers"><img src="https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** <a href="https://github.com/airbytehq/airbyte/stargazers"><img src="https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white" alt="GitHub_Stars"/></a>  
   Leading open-source ELT data ingestion platform automatically extracting settlement reports and ledgers from Stripe, Xero, QuickBooks, NetSuite, Shopify, and PostgreSQL into reconciliation warehouses.
 
-- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** <a href="https://github.com/tigerbeetle/tigerbeetle/stargazers"><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white" alt="GitHub stars"/></a>  
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** <a href="https://github.com/tigerbeetle/tigerbeetle/stargazers"><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white" alt="GitHub_Stars"/></a>  
   Mission-critical, strictly serializable open-source distributed financial accounting database written in Zig—engineered for deterministic high-throughput clearing, settlement, and two-phase ledger reconciliation.
 
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** <a href="https://github.com/dbt-labs/dbt-core/stargazers"><img src="https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white" alt="GitHub stars"/></a>  
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** <a href="https://github.com/dbt-labs/dbt-core/stargazers"><img src="https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white" alt="GitHub_Stars"/></a>  
   Industry-standard open-source SQL transformation framework widely used by FinTech data teams to codify many-to-many Stripe/Adyen/Razorpay payout-to-bank reconciliation models and zero-variance assertions in Git.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** <a href="https://github.com/gristlabs/grist-core/stargazers"><img src="https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** <a href="https://github.com/gristlabs/grist-core/stargazers"><img src="https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white" alt="GitHub_Stars"/></a>  
   Modern open-source relational spreadsheet-database hybrid (BlackLine/Numeric reconciliation-schedule alternative) combining Excel-compatible and Python formulas, cell-level revision history, and granular ACLs.
 
-- **[Great Expectations (`great-expectations/great_expectations`)](https://github.com/great-expectations/great_expectations)** <a href="https://github.com/great-expectations/great_expectations/stargazers"><img src="https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Great Expectations (`great-expectations/great_expectations`)](https://github.com/great-expectations/great_expectations)** <a href="https://github.com/great-expectations/great_expectations/stargazers"><img src="https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white" alt="GitHub_Stars"/></a>  
   Leading open-source data quality framework enforcing automated financial reconciliation gates (`SUM(debits) == SUM(credits)`, `ledger_payout == bank_settlement`, zero orphan transactions) before close.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub_Stars"/></a>  
   Free, open-source online accounting software for small businesses featuring double-entry bookkeeping, bank feeds, transaction reconciliation, and multi-currency financial reporting.
 
-- **[ImmuDB (`codenotary/immudb`)](https://github.com/codenotary/immudb)** <a href="https://github.com/codenotary/immudb/stargazers"><img src="https://img.shields.io/github/stars/codenotary/immudb?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ImmuDB (`codenotary/immudb`)](https://github.com/codenotary/immudb)** <a href="https://github.com/codenotary/immudb/stargazers"><img src="https://img.shields.io/github/stars/codenotary/immudb?style=social&color=white" alt="GitHub_Stars"/></a>  
   Cryptographic Merkle-tree immutable database ensuring reconciliation sign-offs, write-off journals, and ledger balances remain tamper-evident for internal and external auditors.
 
-- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** <a href="https://github.com/beancount/beancount/stargazers"><img src="https://img.shields.io/github/stars/beancount/beancount?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** <a href="https://github.com/beancount/beancount/stargazers"><img src="https://img.shields.io/github/stars/beancount/beancount?style=social&color=white" alt="GitHub_Stars"/></a>  
   Auditable, Git-versioned open-source Plain Text Accounting engine (often paired with Fava) offering built-in balance assertions, bank statement importers, and automated discrepancy detection.
 
-- **[dlt (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** <a href="https://github.com/dlt-hub/dlt/stargazers"><img src="https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white" alt="GitHub stars"/></a>  
+- **[dlt (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** <a href="https://github.com/dlt-hub/dlt/stargazers"><img src="https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white" alt="GitHub_Stars"/></a>  
   Lightweight Python-first open-source data load tool for ingesting payment gateway APIs and bank feeds into DuckDB, BigQuery, or Snowflake for automated reconciliation.
 
-- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** <a href="https://github.com/killbill/killbill/stargazers"><img src="https://img.shields.io/github/stars/killbill/killbill?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** <a href="https://github.com/killbill/killbill/stargazers"><img src="https://img.shields.io/github/stars/killbill/killbill?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source subscription billing and payments platform with built-in invoice-to-payment reconciliation, dunning, and extensible accounting/ERP export plugins.
 
-- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** <a href="https://github.com/simonmichael/hledger/stargazers"><img src="https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white" alt="GitHub stars"/></a>  
+- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** <a href="https://github.com/simonmichael/hledger/stargazers"><img src="https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white" alt="GitHub_Stars"/></a>  
   Fast, cross-platform Plain Text Accounting tool for double-entry bookkeeping, CSV bank statement matching, balance assertions, and CLI/web financial reporting.
 
-- **[GnuCash (`Gnucash/gnucash`)](https://github.com/Gnucash/gnucash)** <a href="https://github.com/Gnucash/gnucash/stargazers"><img src="https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white" alt="GitHub stars"/></a>  
+- **[GnuCash (`Gnucash/gnucash`)](https://github.com/Gnucash/gnucash)** <a href="https://github.com/Gnucash/gnucash/stargazers"><img src="https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white" alt="GitHub_Stars"/></a>  
   Classic open-source double-entry accounting software supporting OFX/QIF bank statement imports, scheduled transactions, and interactive account reconciliation.
 
-- **[Camelot (`camelot-dev/camelot`)](https://github.com/camelot-dev/camelot)** <a href="https://github.com/camelot-dev/camelot/stargazers"><img src="https://img.shields.io/github/stars/camelot-dev/camelot?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Camelot (`camelot-dev/camelot`)](https://github.com/camelot-dev/camelot)** <a href="https://github.com/camelot-dev/camelot/stargazers"><img src="https://img.shields.io/github/stars/camelot-dev/camelot?style=social&color=white" alt="GitHub_Stars"/></a>  
   Python library for extracting structured tables from PDF bank statements and merchant settlement advice into clean DataFrames for automated reconciliation.
 
-- **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** <a href="https://github.com/apache/fineract/stargazers"><img src="https://img.shields.io/github/stars/apache/fineract?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** <a href="https://github.com/apache/fineract/stargazers"><img src="https://img.shields.io/github/stars/apache/fineract?style=social&color=white" alt="GitHub_Stars"/></a>  
   Apache Foundation open-source core banking and financial ledger platform featuring built-in General Ledger accounting, teller/cash reconciliation, maker-checker dual approvals, and audit trails.
 
-- **[Splink (`moj-analytical-services/splink`)](https://github.com/moj-analytical-services/splink)** <a href="https://github.com/moj-analytical-services/splink/stargazers"><img src="https://img.shields.io/github/stars/moj-analytical-services/splink?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Splink (`moj-analytical-services/splink`)](https://github.com/moj-analytical-services/splink)** <a href="https://github.com/moj-analytical-services/splink/stargazers"><img src="https://img.shields.io/github/stars/moj-analytical-services/splink?style=social&color=white" alt="GitHub_Stars"/></a>  
   High-scale open-source probabilistic record-linkage and fuzzy-matching library written in Python (running on DuckDB/Spark) ideal for matching messy bank remittance descriptions to customer invoices.
 
-- **[Soda Core (`sodadata/soda-core`)](https://github.com/sodadata/soda-core)** <a href="https://github.com/sodadata/soda-core/stargazers"><img src="https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Soda Core (`sodadata/soda-core`)](https://github.com/sodadata/soda-core)** <a href="https://github.com/sodadata/soda-core/stargazers"><img src="https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source data reliability and SQL check framework for validating ledger completeness, reconciliation thresholds, and zero-variance rules in CI/CD pipelines.
 
-- **[pgAudit (`pgaudit/pgaudit`)](https://github.com/pgaudit/pgaudit)** <a href="https://github.com/pgaudit/pgaudit/stargazers"><img src="https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white" alt="GitHub stars"/></a>  
+- **[pgAudit (`pgaudit/pgaudit`)](https://github.com/pgaudit/pgaudit)** <a href="https://github.com/pgaudit/pgaudit/stargazers"><img src="https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white" alt="GitHub_Stars"/></a>  
   PostgreSQL audit-logging extension providing detailed session and object audit logs to satisfy SOX and financial compliance requirements on ledger databases.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** <a href="https://github.com/formancehq/ledger/stargazers"><img src="https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** <a href="https://github.com/formancehq/ledger/stargazers"><img src="https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white" alt="GitHub_Stars"/></a>  
   Flagship programmable open-source double-entry financial ledger written in Go featuring the Numscript DSL and automated payment/bank reconciliation workflows for FinTechs and marketplaces.
 
-- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** <a href="https://github.com/moov-io/ach/stargazers"><img src="https://img.shields.io/github/stars/moov-io/ach?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** <a href="https://github.com/moov-io/ach/stargazers"><img src="https://img.shields.io/github/stars/moov-io/ach?style=social&color=white" alt="GitHub_Stars"/></a>  
   Industry-standard open-source Go library and microservice for parsing, generating, and validating NACHA ACH bank settlement files for automated reconciliation.
 
-- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** <a href="https://github.com/moov-io/iso20022/stargazers"><img src="https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** <a href="https://github.com/moov-io/iso20022/stargazers"><img src="https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source Go library for reading, writing, and validating ISO 20022 (`camt.053` / `pain.001`) bank statement and payment messages.
 
-- **[Blnk (`jerry-enebeli/blnk`)](https://github.com/jerry-enebeli/blnk)** <a href="https://github.com/jerry-enebeli/blnk/stargazers"><img src="https://img.shields.io/github/stars/jerry-enebeli/blnk?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Blnk (`jerry-enebeli/blnk`)](https://github.com/jerry-enebeli/blnk)** <a href="https://github.com/jerry-enebeli/blnk/stargazers"><img src="https://img.shields.io/github/stars/jerry-enebeli/blnk?style=social&color=white" alt="GitHub_Stars"/></a>  
   Developer-first open-source financial ledger and reconciliation engine written in Go featuring built-in **automated external statement reconciliation**, custom matching rules, multi-currency wallets, and audit trails.
 
 ---
