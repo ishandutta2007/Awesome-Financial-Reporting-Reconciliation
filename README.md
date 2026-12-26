@@ -62,7 +62,7 @@ The global **Account Reconciliation Software** market is valued at approximately
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted descending by GitHub Stars_Count)*
+*(Sorted descending by GitHub_Stars_Count)*
 
 - **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** <a href="https://github.com/apache/superset/stargazers"><img src="https://img.shields.io/github/stars/apache/superset?style=social&color=white" alt="GitHub_Stars"/></a>  
   Enterprise-ready open-source business intelligence and data visualization platform used by finance and data teams to build real-time reconciliation dashboards, break-monitoring views, and executive close reporting.
